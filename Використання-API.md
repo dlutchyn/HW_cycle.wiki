@@ -45,4 +45,6 @@ data['High'].plot()
 mtpl.show()
 ```
 
+![](https://github.com/dlutchyn/HW_cycle/blob/master/Figure_1.png)
+
 Отримавши всі потрібні графіки та дані приступаємо до подальшого аналізу та роботи.
