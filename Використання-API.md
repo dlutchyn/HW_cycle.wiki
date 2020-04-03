@@ -36,3 +36,12 @@ Date
 
 У цьому нам допоможе складання графіків, їхнє додавання/віднімання та порівняння між собою. Тут нам допоможе наступна бібліотека в python: matplotlib
 Приклад роботи даної бібліотеки:
+
+```python
+import matplotlib.pyplot as mtpl
+
+#create a graph with given attribute of GOLD
+data['High'].plot() 
+mtpl.show()
+```
+
